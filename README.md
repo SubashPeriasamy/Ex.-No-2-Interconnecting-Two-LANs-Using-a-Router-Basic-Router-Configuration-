@@ -16,7 +16,8 @@ ________________________________________
  Description:<br>
 •	PC0 → Switch0 → Router (FastEthernet0/0)<br>
 •	PC1 → Switch1 → Router (FastEthernet0/1)<br>
-(Insert screenshot of your Packet Tracer setup here)<br>
+<img width="1600" height="948" alt="image" src="https://github.com/user-attachments/assets/5265f56b-734f-409e-b04d-319b3586d580" />
+
 ________________________________________
 # IP Addressing Table
 Device	Interface	IP Address	Subnet Mask<br>
@@ -55,6 +56,11 @@ ________________________________________
 •	Router CLI configuration<br>
 •	IP configurations on PCs<br>
 •	Successful ping between PC0 and PC1<br>
+<img width="1600" height="943" alt="image" src="https://github.com/user-attachments/assets/1ea33ed8-577b-40e5-bba9-e3804328bfc9" />
+<img width="1600" height="952" alt="image" src="https://github.com/user-attachments/assets/96228fbb-5627-4592-930c-f03cce93b46b" />
+<img width="1600" height="940" alt="image" src="https://github.com/user-attachments/assets/57e14ba4-eabb-4750-b3ce-06c41d840a68" />
+<img width="1600" height="950" alt="image" src="https://github.com/user-attachments/assets/a478f4a4-7f7d-4867-a730-c23c41070b1b" />
+
 ________________________________________
 # Result
 Successfully configured a router to connect two LANs. Communication between PC0 and PC1 across different networks was tested and verified.
